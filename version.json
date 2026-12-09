@@ -1,9 +1,9 @@
 {
-  "versionCode": 221,
-  "versionName": "0.1.221",
-  "apkUrl": "https://raw.githubusercontent.com/oldrichpospisilik/lektorbot-zkousky/main/apk/lektorbot-0.1.221.apk",
-  "sha256": "4e8836c3a33127cda9f2a441cbf1d849dd21adbdea2058d15cc873236e5563f0",
-  "size": 2921589,
-  "notes": "- Aplikace: README o režimu jen poslouchat a opakování věty při výpadku sítě\n- Aplikace: sluchátka na kartě Pokračuj pustí lekci jen k poslechu, výklad při výpadku sítě zkouší znovu\n- Jen poslouchat: lekce v kapse plyne bez ťukání",
-  "commit": "2d37285cd3d6c7aa792f5a2ee8d34458cd12b225"
+  "versionCode": 223,
+  "versionName": "0.1.223",
+  "apkUrl": "https://raw.githubusercontent.com/oldrichpospisilik/lektorbot-zkousky/main/apk/lektorbot-0.1.223.apk",
+  "sha256": "b088fe8e08142a87c77e1fdcb840aedfb106883d454455819167d469f1e4095a",
+  "size": 3160246,
+  "notes": "- Aplikace: nativní Deníček s kartičkami, Já s mapou znalostí a obrazovka hovoru s Norou\n- Web pro nativní Deníček, Já a hovor v aplikaci: slovíčka a čas učení v přehledu, kresby ze serveru, hlášení hovoru",
+  "commit": "0b77bb19206554a9fa9959996f6a6cc672b161f3"
 }
