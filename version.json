@@ -1,9 +1,9 @@
 {
-  "versionCode": 218,
-  "versionName": "0.1.218",
-  "apkUrl": "https://raw.githubusercontent.com/oldrichpospisilik/lektorbot-zkousky/main/apk/lektorbot-0.1.218.apk",
-  "sha256": "57fc1320c09c21bdcaf0f4dc2ba3e2edd016ca5c2f4dadfd00388f0980242eaf",
+  "versionCode": 221,
+  "versionName": "0.1.221",
+  "apkUrl": "https://raw.githubusercontent.com/oldrichpospisilik/lektorbot-zkousky/main/apk/lektorbot-0.1.221.apk",
+  "sha256": "4e8836c3a33127cda9f2a441cbf1d849dd21adbdea2058d15cc873236e5563f0",
   "size": 2921589,
-  "notes": "- Aplikace pro Android: nativní kostra podle návrhu se spodní lištou, obrazovky Dnes a Lekce\n- Web pro nativní obrazovky aplikace: trasa a přehled pro Dnes a Lekce, tlačítko Lektor zavolá Noře\n- Obraz serveru: produkční režim, zvuk lekcí ve vlastní vrstvě, jen knihovny pro běh\n- Provoz: veřejný server běží na h4, SSH brána pro Lektorbot a vlastní klíče pro produkci",
-  "commit": "d870cdb915b6150760259fcdb337ef1c7be66474"
+  "notes": "- Aplikace: README o režimu jen poslouchat a opakování věty při výpadku sítě\n- Aplikace: sluchátka na kartě Pokračuj pustí lekci jen k poslechu, výklad při výpadku sítě zkouší znovu\n- Jen poslouchat: lekce v kapse plyne bez ťukání",
+  "commit": "2d37285cd3d6c7aa792f5a2ee8d34458cd12b225"
 }
