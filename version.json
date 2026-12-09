@@ -1,9 +1,9 @@
 {
-  "versionCode": 214,
-  "versionName": "0.1.214",
-  "apkUrl": "https://raw.githubusercontent.com/oldrichpospisilik/lektorbot-zkousky/main/apk/lektorbot-0.1.214.apk",
-  "sha256": "67696a422f107cc3835f421507fca962a39ae538bf24f7b2aee3082dd59b89f1",
-  "size": 1928828,
-  "notes": "- Zadání Nory: při zkoušení se zapisuje i „nevím“ a číslo otázky dává aplikace; o zapisování při rozloučení nemluví\n- Aplikace pro Android: výklad hraje telefon v liště a se zhasnutým displejem, samoaktualizace podle Audiotronu\n- Server pro veřejný provoz: hovor přes podepsanou adresu, placené funkce jen pro přihlášené\n- Test poznámek: představení Nory se hledá v zadání při spojení, ne v tichých zprávách\n- Hovor na telefonu: ovladače výkladu za hovoru ustoupí titulku; box ústního zkoušení drží sloupec výsledků",
-  "commit": "3d21745b35871602fec43d1bdaa9b6ef72e00480"
+  "versionCode": 218,
+  "versionName": "0.1.218",
+  "apkUrl": "https://raw.githubusercontent.com/oldrichpospisilik/lektorbot-zkousky/main/apk/lektorbot-0.1.218.apk",
+  "sha256": "57fc1320c09c21bdcaf0f4dc2ba3e2edd016ca5c2f4dadfd00388f0980242eaf",
+  "size": 2921589,
+  "notes": "- Aplikace pro Android: nativní kostra podle návrhu se spodní lištou, obrazovky Dnes a Lekce\n- Web pro nativní obrazovky aplikace: trasa a přehled pro Dnes a Lekce, tlačítko Lektor zavolá Noře\n- Obraz serveru: produkční režim, zvuk lekcí ve vlastní vrstvě, jen knihovny pro běh\n- Provoz: veřejný server běží na h4, SSH brána pro Lektorbot a vlastní klíče pro produkci",
+  "commit": "d870cdb915b6150760259fcdb337ef1c7be66474"
 }
