@@ -1,9 +1,9 @@
 {
-  "versionCode": 223,
-  "versionName": "0.1.223",
-  "apkUrl": "https://raw.githubusercontent.com/oldrichpospisilik/lektorbot-zkousky/main/apk/lektorbot-0.1.223.apk",
-  "sha256": "b088fe8e08142a87c77e1fdcb840aedfb106883d454455819167d469f1e4095a",
-  "size": 3160246,
-  "notes": "- Aplikace: nativní Deníček s kartičkami, Já s mapou znalostí a obrazovka hovoru s Norou\n- Web pro nativní Deníček, Já a hovor v aplikaci: slovíčka a čas učení v přehledu, kresby ze serveru, hlášení hovoru",
-  "commit": "0b77bb19206554a9fa9959996f6a6cc672b161f3"
+  "versionCode": 227,
+  "versionName": "0.1.227",
+  "apkUrl": "https://raw.githubusercontent.com/oldrichpospisilik/lektorbot-zkousky/main/apk/lektorbot-0.1.227.apk",
+  "sha256": "72e7d938f361828f17712ab1dbf408de218df50c5ec53429e0e22b35b3ae8acf",
+  "size": 3212474,
+  "notes": "- Aplikace: připomínky lekce a slovíček, hovor u ucha zhasne displej, Nora v plovoucím okénku\n- Web pro připomínky v aplikaci: u nedávno znalého slovíčka čas, kdy je zase na řadě\n- pls mame nekde navrh andoird aplikace ?: navrh/android-co-dal.html, navrh/android-co-dal.pdf\n- Nora ve vlastním účtu ElevenLabs veřejného serveru",
+  "commit": "0c95e2f2cd5d8018d7eb0c02ee78e6e9b7a8333a"
 }
