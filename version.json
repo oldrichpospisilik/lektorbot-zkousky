@@ -1,9 +1,9 @@
 {
-  "versionCode": 234,
-  "versionName": "0.1.234",
-  "apkUrl": "https://raw.githubusercontent.com/oldrichpospisilik/lektorbot-zkousky/main/apk/lektorbot-0.1.234.apk",
-  "sha256": "fa70198cb7103cad95053ecb9d1d7eaeb204efad73b055dff534a01fbef0a07c",
+  "versionCode": 236,
+  "versionName": "0.1.236",
+  "apkUrl": "https://raw.githubusercontent.com/oldrichpospisilik/lektorbot-zkousky/main/apk/lektorbot-0.1.236.apk",
+  "sha256": "d06179f57ac91bafb4a75a1b2d2757ec3ae314ff9f0711abb12721636dc71da9",
   "size": 3264946,
-  "notes": "- Test lekcí na cestu: na smazání obsahu počká, maže se na vlákně správce stahování\n- README: gesta v kroku lekce\n- Aplikace: promluvu z lekce znovu od začátku na dvojí klepnutí\n- Gesta v kroku lekce v aplikaci: přejetím na další krok, dvojí klepnutí zopakuje",
-  "commit": "cd8f18ab3cafebceef7eb466b66b0fe56addd84a"
+  "notes": "- Aplikace: menu Já ve skupinách a podstránky s hlavičkou zpět\n- Web pro menu Já v aplikaci: nastavení profilu po částech",
+  "commit": "2746b21afa7db370504c4db84f45d622635420a8"
 }
