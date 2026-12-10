@@ -1,9 +1,9 @@
 {
-  "versionCode": 229,
-  "versionName": "0.1.229",
-  "apkUrl": "https://raw.githubusercontent.com/oldrichpospisilik/lektorbot-zkousky/main/apk/lektorbot-0.1.229.apk",
-  "sha256": "75977179c1db65dec67e4169d9f78f9fc47381dfbc163a0c6114ec15ca782938",
-  "size": 3272790,
-  "notes": "- Aplikace: lekce na cestu, stažená lekce hraje i bez signálu\n- Server pro lekce na cestu: seznam souborů lekce s velikostí a otiskem",
-  "commit": "9baa02a23553b54f5549f921c24823097b3a0b48"
+  "versionCode": 230,
+  "versionName": "0.1.230",
+  "apkUrl": "https://raw.githubusercontent.com/oldrichpospisilik/lektorbot-zkousky/main/apk/lektorbot-0.1.230.apk",
+  "sha256": "145d0eadcde336eee0a45fde65c8ac8c83cb1e6b2070f5ea3eae2463d9dfe549",
+  "size": 3264946,
+  "notes": "- Aplikace: adaptivní ikona, telefon ji už neořízne",
+  "commit": "96abaa680723b58b3a63569413c256212a1fa6bf"
 }
