@@ -1,9 +1,9 @@
 {
-  "versionCode": 236,
-  "versionName": "0.1.236",
-  "apkUrl": "https://raw.githubusercontent.com/oldrichpospisilik/lektorbot-zkousky/main/apk/lektorbot-0.1.236.apk",
-  "sha256": "d06179f57ac91bafb4a75a1b2d2757ec3ae314ff9f0711abb12721636dc71da9",
-  "size": 3264946,
-  "notes": "- Aplikace: menu Já ve skupinách a podstránky s hlavičkou zpět\n- Web pro menu Já v aplikaci: nastavení profilu po částech",
-  "commit": "2746b21afa7db370504c4db84f45d622635420a8"
+  "versionCode": 238,
+  "versionName": "0.1.238",
+  "apkUrl": "https://raw.githubusercontent.com/oldrichpospisilik/lektorbot-zkousky/main/apk/lektorbot-0.1.238.apk",
+  "sha256": "268180d77422f626b9e876873bdcdf644bc092c758f8c7fabfdb51d363f7c999",
+  "size": 3281878,
+  "notes": "- Aplikace: Ukázat v hovoru vyfotí sešit pro Noru\n- Ukaž lektorovi: server přečte fotku sešitu přes Claude a Nora k ní odpoví",
+  "commit": "27112c341fc46676051da10b1f452e94cc6d241c"
 }
