@@ -1,9 +1,9 @@
 {
-  "versionCode": 230,
-  "versionName": "0.1.230",
-  "apkUrl": "https://raw.githubusercontent.com/oldrichpospisilik/lektorbot-zkousky/main/apk/lektorbot-0.1.230.apk",
-  "sha256": "145d0eadcde336eee0a45fde65c8ac8c83cb1e6b2070f5ea3eae2463d9dfe549",
+  "versionCode": 234,
+  "versionName": "0.1.234",
+  "apkUrl": "https://raw.githubusercontent.com/oldrichpospisilik/lektorbot-zkousky/main/apk/lektorbot-0.1.234.apk",
+  "sha256": "fa70198cb7103cad95053ecb9d1d7eaeb204efad73b055dff534a01fbef0a07c",
   "size": 3264946,
-  "notes": "- Aplikace: adaptivní ikona, telefon ji už neořízne",
-  "commit": "96abaa680723b58b3a63569413c256212a1fa6bf"
+  "notes": "- Test lekcí na cestu: na smazání obsahu počká, maže se na vlákně správce stahování\n- README: gesta v kroku lekce\n- Aplikace: promluvu z lekce znovu od začátku na dvojí klepnutí\n- Gesta v kroku lekce v aplikaci: přejetím na další krok, dvojí klepnutí zopakuje",
+  "commit": "cd8f18ab3cafebceef7eb466b66b0fe56addd84a"
 }
