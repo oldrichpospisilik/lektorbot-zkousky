@@ -1,9 +1,9 @@
 {
-  "versionCode": 262,
-  "versionName": "0.1.262",
-  "apkUrl": "https://raw.githubusercontent.com/oldrichpospisilik/lektorbot-zkousky/main/apk/lektorbot-0.1.262.apk",
-  "sha256": "92f1f80c590360c9ba322127678d364497af765b6bec9bbbfd5c33bc049636e0",
-  "size": 3332358,
-  "notes": "- Android Auto: zpráva, proč lekce v autě nejde pustit, dojde až do auta\n- Google Play: pozor na produkční vydání místo interního testu\n- Android Auto: lekce v autě hraje telefon sám, bez stránky\n- Plán: Měsíc anglicky hotový, zbývá kontrola rodilým mluvčím\n- Anglický Měsíc: Viktorův pozdrav na úvodu lekce a kapitoly jazykem lekce\n- Měsíc anglicky: lekce v jiném jazyce se společným postupem a Nora v angličtině\n- Odkaz k přihlášení otevře i verzi z Google Play: otisk klíče Googlu v assetlinks\n- Google Play: interní test založený, odkaz pro testery\n- Google Play: sestavení play bez samoaktualizace, skript AAB a texty do obchodu",
-  "commit": "85688ce27f266c4ff8974faa2057dc72a830af44"
+  "versionCode": 271,
+  "versionName": "0.1.271",
+  "apkUrl": "https://raw.githubusercontent.com/oldrichpospisilik/lektorbot-zkousky/main/apk/lektorbot-0.1.271.apk",
+  "sha256": "54484f9d7d59280dc28d806e2f1c2f534dcd4c76b91e45d77190aeb06be37029",
+  "size": 3348790,
+  "notes": "- Aplikace: záznam pro ladění Android Auto a jeho odeslání z Já\n- Na noční obloze: věta bez data začíná velkým písmenem\n- Web: úvod jako Dnes z aplikace a spodní lišta na telefonu\n- Pryč dočasný náhled Já (test, který schválně padal kvůli snímku)\n- Já na telefonu: název lekce na mapě na jeden řádek, lišta s avatarem na jednom řádku\n- Aplikace: popisky hvězd na mapě znalostí se nepřekrývají, stejně jako na webu\n- Já na webu: popisky hvězd na mapě znalostí se nepřekrývají\n- Pls vytunili jsme andorid aplikaci ale we…: e2e/_nahled.spec.ts\n- Web: Já jako v aplikaci, s úrovní, cestou, mapou znalostí a menu po částech",
+  "commit": "00453f775aaced0b1e540a4b6fc070abeaa0d9ac"
 }
