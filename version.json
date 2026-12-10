@@ -1,9 +1,9 @@
 {
-  "versionCode": 227,
-  "versionName": "0.1.227",
-  "apkUrl": "https://raw.githubusercontent.com/oldrichpospisilik/lektorbot-zkousky/main/apk/lektorbot-0.1.227.apk",
-  "sha256": "72e7d938f361828f17712ab1dbf408de218df50c5ec53429e0e22b35b3ae8acf",
-  "size": 3212474,
-  "notes": "- Aplikace: připomínky lekce a slovíček, hovor u ucha zhasne displej, Nora v plovoucím okénku\n- Web pro připomínky v aplikaci: u nedávno znalého slovíčka čas, kdy je zase na řadě\n- pls mame nekde navrh andoird aplikace ?: navrh/android-co-dal.html, navrh/android-co-dal.pdf\n- Nora ve vlastním účtu ElevenLabs veřejného serveru",
-  "commit": "0c95e2f2cd5d8018d7eb0c02ee78e6e9b7a8333a"
+  "versionCode": 229,
+  "versionName": "0.1.229",
+  "apkUrl": "https://raw.githubusercontent.com/oldrichpospisilik/lektorbot-zkousky/main/apk/lektorbot-0.1.229.apk",
+  "sha256": "75977179c1db65dec67e4169d9f78f9fc47381dfbc163a0c6114ec15ca782938",
+  "size": 3272790,
+  "notes": "- Aplikace: lekce na cestu, stažená lekce hraje i bez signálu\n- Server pro lekce na cestu: seznam souborů lekce s velikostí a otiskem",
+  "commit": "9baa02a23553b54f5549f921c24823097b3a0b48"
 }
