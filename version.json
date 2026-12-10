@@ -1,9 +1,9 @@
 {
-  "versionCode": 238,
-  "versionName": "0.1.238",
-  "apkUrl": "https://raw.githubusercontent.com/oldrichpospisilik/lektorbot-zkousky/main/apk/lektorbot-0.1.238.apk",
-  "sha256": "268180d77422f626b9e876873bdcdf644bc092c758f8c7fabfdb51d363f7c999",
-  "size": 3281878,
-  "notes": "- Aplikace: Ukázat v hovoru vyfotí sešit pro Noru\n- Ukaž lektorovi: server přečte fotku sešitu přes Claude a Nora k ní odpoví",
-  "commit": "27112c341fc46676051da10b1f452e94cc6d241c"
+  "versionCode": 249,
+  "versionName": "0.1.249",
+  "apkUrl": "https://raw.githubusercontent.com/oldrichpospisilik/lektorbot-zkousky/main/apk/lektorbot-0.1.249.apk",
+  "sha256": "95316bc2ee2446418f407b5190c13e2db126614fda17c6f33a81dc71860896b7",
+  "size": 3299114,
+  "notes": "- Aplikace: režim Na cestu a Android Auto\n- Plán: fáze 2 hotová na dev adrese, změřený náklad minuty, hlasy rodilých mluvčích; test minut bez cizího mikrofonu\n- Minuty s Norou: peněženka, dárek po registraci, rezervace a vyúčtování podle ElevenLabs\n- Lekce: na kartách skutečné fotky místo kreseb, seznam vypadá jednotně\n- Plán: lekce taky do jazyků, první přeložená Měsíc anglicky\n- Test gest: klepnutí jde rovnou do prohlížeče jako tah\n- Souhlas s podmínkami: zaškrtávátko a text nepřebírají styl políčka e-mailu\n- Denní strop poznámek (20) a kontroly výslovnosti (100) na účet\n- Dokumentace: registrace s kódem a souhlasem, kdy otevřít účty všem\n- Registrace pro všechny: souhlas s podmínkami, kód z e-mailu, uvítání\n- Před odpovědí Kolego",
+  "commit": "e5d72eb1003994de6d2bd3a018a82e9c3de13aed"
 }
