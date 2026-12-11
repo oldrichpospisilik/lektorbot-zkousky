@@ -1,9 +1,9 @@
 {
-  "versionCode": 306,
-  "versionName": "0.1.306",
-  "apkUrl": "https://raw.githubusercontent.com/oldrichpospisilik/lektorbot-zkousky/main/apk/lektorbot-0.1.306.apk",
-  "sha256": "2c9b90abbc33a4d8e2c8d29852cae773dab3d345390c5b04bf0191d9e37454b2",
+  "versionCode": 311,
+  "versionName": "0.1.311",
+  "apkUrl": "https://raw.githubusercontent.com/oldrichpospisilik/lektorbot-zkousky/main/apk/lektorbot-0.1.311.apk",
+  "sha256": "fb759cd30013b0c850e82aabb4453b734cb7a8d53dd9a4b98be668c68bafb6cf",
   "size": 3365166,
-  "notes": "- Vydání zkoušky: poznámky omezí git log sám, s pipefail by ho head utnul a vydání skončilo bez hlášky\n- Web po částech: prohlížeč stáhne s úvodem aplikaci a kostry lekcí, kurz až s otevřenou lekcí\n- Kostra lekce: katalog, mapa, hledání, postup a jiskry pracují s výtahem z lekce, plnou lekci potřebuje jen přehrávač\n- Test Dnes: pruh u karty Pokračuj se jmenuje podle částí kapitoly\n- Mezipaměť prohlížeče: soubory webu, obrázky a nahrávky jdou ven s otiskem obsahu a nezměněné se nestahují znovu\n- Kurz je balíček: lekce, pokusy a slovíčka pohromadě ve své složce, kořen obsahu se z balíčků skládá\n- Test auta: místo v lekci říká část, ne krok\n- Lekce: jedno tlačítko Dál, klepnutí po kouscích části a podržení o celou část\n- Test vzorové lekce: odpověď ve výběru se volí podle textu volby\n- Testy lekcí v prohlížeči leží u svých témat v obsah/, v e2e/ zůstaly testy aplikace\n- Jak poznáváme vesmír: „mnohosetkrát menší“ v navázání paralaxy a celé dny v Koperníkově pokusu při puštěném čase\n- Testy aplikace stojí na vzorovém katalogu, ne na živých lekcích\n- Obsah: kontrola dat úloh a jedinečnosti id, vzorová lekce se všemi druhy úloh a test v prohlížeči nad ní\n- Kurz Jak poznáváme vesmír: Objevování nebe, Spektra a Dalekohledy s Viktorem a Norou a závěrečná zkouška\n- Návrh: jedno tlačítko Dál (klepnutí po kouscích, podržení po částech) na počítači i v aplikaci\n- Aplikace: dočasný záznam vět výkladu a hlášení telefonu na server; test, že po Nořině úvodu stránka pošle Viktorovu větu\n- Test mapy Astronomie: počet lekcí bere ze souhrnu tématu, nepadá s každým novým kurzem\n- Přihlášení na druhém zařízení: jiskry z účtu se zapamatují hned po zápisu dat, ne až po synchronizaci\n- Obsah zvlášť od aplikace: lekce, kresby, pokusy a modely ve složce obsah/\n- Kurz Einstein a extrémní vesmír: gravitace, relativita a černé díry s Viktorem a Norou a závěrečná zkouška",
-  "commit": "f95ed47bd08652e451b721c75b7fabebd16e55cf"
+  "notes": "- Dočasný záznam z aplikace jde i do souboru ve složce dat, ať přežije nové nasazení; pryč průzkumný test\n- Pls v minulosti jsem mel jeden pozadavek…: e2e/zz-pruzkum.spec.ts\n- Aplikace v telefonu bere web po částech: rychlejší start, kurzy na pozadí a všechny části i na cestu\n- Dočasný záznam z aplikace: otevřená okna s rozměry, chyby stránky, klepnutí a stránka po přechodu\n- Čekající lekce hlásí, že se skládá, a testy v prohlížeči po otevření adresy počkají na kurz",
+  "commit": "5769420374394ccaf2e43d3cef95c72b6607aaa8"
 }
