@@ -1,9 +1,9 @@
 {
-  "versionCode": 311,
-  "versionName": "0.1.311",
-  "apkUrl": "https://raw.githubusercontent.com/oldrichpospisilik/lektorbot-zkousky/main/apk/lektorbot-0.1.311.apk",
-  "sha256": "fb759cd30013b0c850e82aabb4453b734cb7a8d53dd9a4b98be668c68bafb6cf",
+  "versionCode": 312,
+  "versionName": "0.1.312",
+  "apkUrl": "https://raw.githubusercontent.com/oldrichpospisilik/lektorbot-zkousky/main/apk/lektorbot-0.1.312.apk",
+  "sha256": "dfa9620ffc0f50e025ec5249887880b8f0450d6350805094a3393e700b56c741",
   "size": 3365166,
-  "notes": "- Dočasný záznam z aplikace jde i do souboru ve složce dat, ať přežije nové nasazení; pryč průzkumný test\n- Pls v minulosti jsem mel jeden pozadavek…: e2e/zz-pruzkum.spec.ts\n- Aplikace v telefonu bere web po částech: rychlejší start, kurzy na pozadí a všechny části i na cestu\n- Dočasný záznam z aplikace: otevřená okna s rozměry, chyby stránky, klepnutí a stránka po přechodu\n- Čekající lekce hlásí, že se skládá, a testy v prohlížeči po otevření adresy počkají na kurz",
-  "commit": "5769420374394ccaf2e43d3cef95c72b6607aaa8"
+  "notes": "- Aplikace: relace výkladu zase slyší přehrávač, stránka se dozví, že věta hraje a dohrála",
+  "commit": "d84a36bbef2bc7cc290a6728397d131724d3f0c0"
 }
