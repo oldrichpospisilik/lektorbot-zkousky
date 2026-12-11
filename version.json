@@ -1,9 +1,9 @@
 {
-  "versionCode": 312,
-  "versionName": "0.1.312",
-  "apkUrl": "https://raw.githubusercontent.com/oldrichpospisilik/lektorbot-zkousky/main/apk/lektorbot-0.1.312.apk",
-  "sha256": "dfa9620ffc0f50e025ec5249887880b8f0450d6350805094a3393e700b56c741",
+  "versionCode": 313,
+  "versionName": "0.1.313",
+  "apkUrl": "https://raw.githubusercontent.com/oldrichpospisilik/lektorbot-zkousky/main/apk/lektorbot-0.1.313.apk",
+  "sha256": "82647a8f1c1f0f5456f1e8b3e7e8a248eb01a4a47eb1040b4dd2941998585b11",
   "size": 3365166,
-  "notes": "- Aplikace: relace výkladu zase slyší přehrávač, stránka se dozví, že věta hraje a dohrála",
-  "commit": "d84a36bbef2bc7cc290a6728397d131724d3f0c0"
+  "notes": "- Aplikace: po nové verzi webu zůstane v telefonu stará stránka, dokud není nová celá stažená",
+  "commit": "e5b85edb8b2427c49b62a5fa018bf9b9fba5f0fa"
 }
