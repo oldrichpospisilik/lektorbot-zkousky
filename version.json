@@ -1,9 +1,9 @@
 {
-  "versionCode": 271,
-  "versionName": "0.1.271",
-  "apkUrl": "https://raw.githubusercontent.com/oldrichpospisilik/lektorbot-zkousky/main/apk/lektorbot-0.1.271.apk",
-  "sha256": "54484f9d7d59280dc28d806e2f1c2f534dcd4c76b91e45d77190aeb06be37029",
-  "size": 3348790,
-  "notes": "- Aplikace: záznam pro ladění Android Auto a jeho odeslání z Já\n- Na noční obloze: věta bez data začíná velkým písmenem\n- Web: úvod jako Dnes z aplikace a spodní lišta na telefonu\n- Pryč dočasný náhled Já (test, který schválně padal kvůli snímku)\n- Já na telefonu: název lekce na mapě na jeden řádek, lišta s avatarem na jednom řádku\n- Aplikace: popisky hvězd na mapě znalostí se nepřekrývají, stejně jako na webu\n- Já na webu: popisky hvězd na mapě znalostí se nepřekrývají\n- Pls vytunili jsme andorid aplikaci ale we…: e2e/_nahled.spec.ts\n- Web: Já jako v aplikaci, s úrovní, cestou, mapou znalostí a menu po částech",
-  "commit": "00453f775aaced0b1e540a4b6fc070abeaa0d9ac"
+  "versionCode": 277,
+  "versionName": "0.1.277",
+  "apkUrl": "https://raw.githubusercontent.com/oldrichpospisilik/lektorbot-zkousky/main/apk/lektorbot-0.1.277.apk",
+  "sha256": "8251d3bd72b9eeb92a6dbb251ac7d5eaef6fd253946e7b1ef42baaf967ea6526",
+  "size": 3365174,
+  "notes": "- Kurz Počítač a internet: tři lekce s Viktorem a Norou a závěrečná zkouška\n- Test přehledu pro aplikaci: rozcestník, témata s kurzy, zájem a obloha až po začátku astronomie\n- Test oslavy: nová úroveň začíná na jiné stránce, než na které profil vznikl\n- Web: oslava jisker jako v aplikaci (bublina +N ✦, okno nové úrovně, tečka na Já)\n- Dnes poprvé: rozcestník prvních lekcí a Co tě zajímá?, po první lekci Tvoje témata\n- Návrh: Dnes pro první návštěvu a Lekce po tématech a kurzech",
+  "commit": "764d60feab9d37f7fadbbb2038f0934b4e52bf7d"
 }
